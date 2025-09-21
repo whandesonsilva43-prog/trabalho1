@@ -38,6 +38,5 @@ public class Livro {
         System.out.println("Título: " + titulo);
         System.out.println("Autor: " + autor);
         System.out.println("Preço: R$ " + preco);
-        System.out.println("-----------------------------");
     }
 }
